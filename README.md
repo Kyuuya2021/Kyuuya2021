@@ -19,6 +19,7 @@
 
 <!-- ソーシャルリンク -->
 <p>
+  <a href="https://kawasome.com"><img src="https://img.shields.io/badge/Portfolio-kawasome.com-1A3BC4?style=for-the-badge" alt="Portfolio: kawasome.com" /></a>
   <a href="https://zenn.dev/YOUR_ZENN_ID"><img src="https://img.shields.io/badge/Zenn-3EA8FF?style=for-the-badge&logo=zenn&logoColor=white" /></a>
   <a href="https://x.com/YOUR_X_ID"><img src="https://img.shields.io/badge/X_(Twitter)-000000?style=for-the-badge&logo=x&logoColor=white" /></a>
   <a href="https://www.facebook.com/profile.php?id=100093034111137"><img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" /></a>
@@ -53,6 +54,8 @@
 茨城工業高等専門学校（電気・電子系）出身。在学中からパワーエレクトロニクス分野で自動運転EV・ドローン開発に取り組み、**Stanford School of Engineering 外部特別研究員**としてアメリカでの研究活動を経験。現在は **株式会社プライア CTO** として「アート×技術×アントレプレナーシップ」の領域で事業を展開しています。
 
 日本から世界へ。常に最新技術を取り入れ、新たな挑戦に果敢に取り組むことが、私の強みです。
+
+📁 LP・Webサイトの制作、Webアプリの開発、広告動画、ポスターの制作事例は **[kawasome.com](https://kawasome.com)** にまとめています。
 
 > 💭 **Vision** — 誰もが前向きに生きていける社会の実現を。新たな職業、「**革命家**」を目指して。
 
